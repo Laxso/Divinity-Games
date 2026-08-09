@@ -22,7 +22,6 @@
         href="app.css"
     >
 
-    <!-- Google Font -->
     <link
         rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap"
@@ -37,139 +36,91 @@
         /* ================================================= */
 
         body {
-
             font-family: Arial, sans-serif;
-
             margin: 0;
-
             padding: 0;
-
             scroll-behavior: smooth;
-
         }
 
 
         header,
         footer {
-
             background-color: #333;
-
             color: white;
-
             text-align: center;
-
             padding: 15px 0;
-
         }
 
 
         nav {
-
             display: flex;
-
             flex-direction: column;
-
             align-items: center;
-
         }
 
 
         nav ul {
-
             list-style-type: none;
-
             padding: 0;
-
             margin: 0;
-
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             gap: 10px;
-
         }
 
 
         nav ul li {
-
             display: inline;
-
             margin: 0;
-
         }
 
 
         nav ul li a {
-
             color: white;
-
             text-decoration: none;
-
             font-size: 18px;
-
         }
 
 
         main {
-
             padding: 20px;
-
         }
 
 
         section {
-
             margin-bottom: 50px;
-
         }
 
 
         .hero {
-
             background-color: #ccc;
-
             text-align: center;
-
             padding: 100px 20px;
-
         }
 
 
         .about-section,
         .artist-section {
-
             padding: 50px;
-
             background-color: #f4f4f4;
-
         }
 
 
         .game-grid {
-
             display: flex;
-
             gap: 20px;
-
         }
 
 
         .game-item {
-
             flex: 1;
-
             text-align: center;
-
         }
 
 
         footer {
-
             margin-top: 50px;
-
         }
 
 
@@ -191,13 +142,11 @@
             color: white;
 
             font-size: 14px;
-
             font-weight: bold;
 
             padding: 10px 18px;
 
             border: none;
-
             border-radius: 20px;
 
             cursor: pointer;
@@ -205,6 +154,16 @@
             box-shadow:
                 0 4px 6px rgba(0,0,0,0.3);
 
+        }
+
+
+
+        /* ================================================= */
+        /* LEARN MORE BUTTON */
+        /* ================================================= */
+
+        #learnMoreButton {
+            color: white !important;
         }
 
 
@@ -328,14 +287,11 @@
 
 
         /* ================================================= */
-        /* BOUNCE ANIMATION */
+        /* BOUNCE */
         /* ================================================= */
 
         .bounce-item:hover {
-
-            animation:
-                bounce 0.6s ease infinite;
-
+            animation: bounce 0.6s ease infinite;
         }
 
 
@@ -343,18 +299,11 @@
 
             0%,
             100% {
-
-                transform:
-                    translateY(0);
-
+                transform: translateY(0);
             }
 
-
             50% {
-
-                transform:
-                    translateY(-8px);
-
+                transform: translateY(-8px);
             }
 
         }
@@ -362,43 +311,22 @@
 
 
         /* ================================================= */
-        /* DESKTOP VIEW */
+        /* PC VIEW */
         /* ================================================= */
 
-
-        /*
-            On desktop the sections appear normally.
-
-            The details tabs are still used in the HTML,
-            but the tab header is hidden.
-        */
-
         body.pc-view .phone-tab {
-
             display: block;
-
             margin-bottom: 50px;
-
         }
 
 
         body.pc-view .phone-tab > summary {
-
             display: none;
-
         }
 
 
-        /*
-            This makes the content visible on PC regardless
-            of whether the details element is technically
-            open or closed.
-        */
-
         body.pc-view .phone-tab-content {
-
             display: block !important;
-
         }
 
 
@@ -421,9 +349,7 @@
 
 
 
-        /* ================================================= */
-        /* PHONE LOGO */
-        /* ================================================= */
+        /* LOGO */
 
         body.phone-view header nav > img {
 
@@ -437,9 +363,7 @@
 
 
 
-        /* ================================================= */
-        /* PHONE NAVIGATION */
-        /* ================================================= */
+        /* NAV */
 
         body.phone-view header nav ul {
 
@@ -482,9 +406,7 @@
 
 
 
-        /* ================================================= */
-        /* PHONE VIEW MODE BUTTON */
-        /* ================================================= */
+        /* PHONE MODE BUTTON */
 
         body.phone-view .view-mode-section {
 
@@ -498,14 +420,10 @@
 
 
 
-        /* ================================================= */
         /* PHONE MAIN */
-        /* ================================================= */
 
         body.phone-view main {
-
             padding: 10px;
-
         }
 
 
@@ -513,11 +431,6 @@
         /* ================================================= */
         /* PHONE HOME */
         /* ================================================= */
-
-
-        /*
-            Home does NOT become a tab.
-        */
 
         body.phone-view #home {
 
@@ -532,15 +445,10 @@
         }
 
 
-
-        /*
-            Hide Learn More only in phone mode.
-        */
+        /* Hide Learn More in phone mode */
 
         body.phone-view #learnMoreButton {
-
             display: none;
-
         }
 
 
@@ -555,8 +463,7 @@
 
             width: 100%;
 
-            margin:
-                0 0 12px 0;
+            margin: 0 0 12px 0;
 
             border-radius: 10px;
 
@@ -570,8 +477,6 @@
         }
 
 
-
-        /* TAB TITLE */
 
         body.phone-view .phone-tab > summary {
 
@@ -605,8 +510,6 @@
 
 
 
-        /* REMOVE DEFAULT DETAILS ARROW */
-
         body.phone-view
         .phone-tab
         > summary::-webkit-details-marker {
@@ -616,8 +519,6 @@
         }
 
 
-
-        /* CUSTOM ARROW */
 
         body.phone-view
         .phone-tab
@@ -634,33 +535,25 @@
 
 
 
-        /* ROTATE ARROW WHEN OPEN */
-
         body.phone-view
         .phone-tab[open]
         > summary::after {
 
-            transform:
-                rotate(180deg);
+            transform: rotate(180deg);
 
         }
 
 
-
-        /* TAB HOVER */
 
         body.phone-view
         .phone-tab
         > summary:hover {
 
-            filter:
-                brightness(1.15);
+            filter: brightness(1.15);
 
         }
 
 
-
-        /* TAB CONTENT */
 
         body.phone-view
         .phone-tab-content {
@@ -670,6 +563,7 @@
             background-color: #f4f4f4;
 
         }
+
 
 
         body.phone-view
@@ -682,10 +576,6 @@
 
 
 
-        /* ================================================= */
-        /* PHONE SECTIONS */
-        /* ================================================= */
-
         body.phone-view
         .about-section,
 
@@ -697,6 +587,7 @@
         }
 
 
+
         body.phone-view
         .game-grid {
 
@@ -705,10 +596,6 @@
         }
 
 
-
-        /* ================================================= */
-        /* PHONE SOCIAL MEDIA */
-        /* ================================================= */
 
         body.phone-view
         .social-container {
@@ -756,7 +643,7 @@
 
 
         <!-- ================================================= -->
-        <!-- NAVIGATION BUTTONS -->
+        <!-- NAVIGATION -->
         <!-- ================================================= -->
 
         <ul>
@@ -860,7 +747,7 @@
 
 
 
-            <!-- JOIN THE TEAM -->
+            <!-- JOIN TEAM -->
 
             <li>
 
@@ -892,7 +779,7 @@
 
 
         <!-- ================================================= -->
-        <!-- VIEW MODE SECTION -->
+        <!-- VIEW MODE -->
         <!-- ================================================= -->
 
         <div class="view-mode-section">
@@ -923,7 +810,7 @@
 
 
 <!-- ================================================= -->
-<!-- MAIN CONTENT -->
+<!-- MAIN -->
 <!-- ================================================= -->
 
 <main>
@@ -933,13 +820,6 @@
     <!-- ================================================= -->
     <!-- HOME -->
     <!-- ================================================= -->
-
-
-    <!--
-        Home always stays visible.
-
-        It does NOT become a tab in phone mode.
-    -->
 
     <section
 
@@ -975,6 +855,7 @@
                 font-size:16px;
                 padding:12px 25px;
                 border-radius:25px;
+                color:white;
             "
 
             onclick="learnMore()"
@@ -991,7 +872,7 @@
 
 
     <!-- ================================================= -->
-    <!-- SOCIAL MEDIA TAB -->
+    <!-- SOCIAL MEDIA -->
     <!-- ================================================= -->
 
     <details
@@ -999,6 +880,8 @@
         class="phone-tab"
 
         id="social-tab"
+
+        open
 
     >
 
@@ -1050,9 +933,7 @@
 
 
 
-                    <!-- ================================================= -->
                     <!-- INSTAGRAM -->
-                    <!-- ================================================= -->
 
                     <div
 
@@ -1133,9 +1014,7 @@
 
 
 
-                    <!-- ================================================= -->
                     <!-- YOUTUBE -->
-                    <!-- ================================================= -->
 
                     <div
 
@@ -1229,7 +1108,7 @@
 
 
     <!-- ================================================= -->
-    <!-- ABOUT DIVINITY GAMES TAB -->
+    <!-- ABOUT DIVINITY GAMES -->
     <!-- ================================================= -->
 
     <details
@@ -1237,6 +1116,8 @@
         class="phone-tab"
 
         id="about-tab"
+
+        open
 
     >
 
@@ -1286,7 +1167,7 @@
 
 
     <!-- ================================================= -->
-    <!-- ABOUT ME TAB -->
+    <!-- ABOUT ME -->
     <!-- ================================================= -->
 
     <details
@@ -1294,6 +1175,8 @@
         class="phone-tab"
 
         id="about-me-tab"
+
+        open
 
     >
 
@@ -1394,7 +1277,7 @@
 
 
     <!-- ================================================= -->
-    <!-- CURRENT PROJECT TAB -->
+    <!-- CURRENT PROJECT -->
     <!-- ================================================= -->
 
     <details
@@ -1402,6 +1285,8 @@
         class="phone-tab"
 
         id="games-tab"
+
+        open
 
     >
 
@@ -1509,11 +1394,6 @@
             );
 
 
-        /*
-            If somehow Learn More is triggered
-            while in phone mode, open About.
-        */
-
         if (
             document.body.classList.contains(
                 "phone-view"
@@ -1543,28 +1423,26 @@
 
 
     /* ================================================= */
-    /* CLOSE ALL TABS */
+    /* CLOSE ALL PHONE TABS */
     /* ================================================= */
 
     function closeAllTabs() {
 
 
-        const tabs =
-            document.querySelectorAll(
+        document
+            .querySelectorAll(
                 ".phone-tab"
+            )
+            .forEach(
+
+                function(tab) {
+
+                    tab.open =
+                        false;
+
+                }
+
             );
-
-
-        tabs.forEach(
-
-            function(tab) {
-
-                tab.open =
-                    false;
-
-            }
-
-        );
 
 
     }
@@ -1572,7 +1450,34 @@
 
 
     /* ================================================= */
-    /* PHONE / PC VIEW SWITCH */
+    /* OPEN ALL PC SECTIONS */
+    /* ================================================= */
+
+    function openAllTabs() {
+
+
+        document
+            .querySelectorAll(
+                ".phone-tab"
+            )
+            .forEach(
+
+                function(tab) {
+
+                    tab.open =
+                        true;
+
+                }
+
+            );
+
+
+    }
+
+
+
+    /* ================================================= */
+    /* PHONE / PC SWITCH */
     /* ================================================= */
 
     function toggleViewMode() {
@@ -1589,19 +1494,8 @@
 
 
 
-        /*
-            IMPORTANT:
-
-            Close every tab EVERY TIME
-            the mode changes.
-        */
-
-        closeAllTabs();
-
-
-
         /* ================================================= */
-        /* SWITCH TO PHONE MODE */
+        /* PC -> PHONE */
         /* ================================================= */
 
         if (
@@ -1625,12 +1519,15 @@
                 "Switch to PC View";
 
 
+            closeAllTabs();
+
+
         }
 
 
 
         /* ================================================= */
-        /* SWITCH TO PC MODE */
+        /* PHONE -> PC */
         /* ================================================= */
 
         else {
@@ -1650,6 +1547,9 @@
                 "Switch to Phone View";
 
 
+            openAllTabs();
+
+
         }
 
 
@@ -1658,7 +1558,7 @@
 
 
     /* ================================================= */
-    /* OPEN PHONE TAB */
+    /* OPEN PHONE TAB FROM NAV */
     /* ================================================= */
 
     function openPhoneTab(
@@ -1681,10 +1581,8 @@
 
             if (tab) {
 
-
                 tab.open =
                     true;
-
 
             }
 
@@ -1697,7 +1595,7 @@
 
 
     /* ================================================= */
-    /* ABOUT NAV BUTTON */
+    /* ABOUT BUTTON */
     /* ================================================= */
 
     document
@@ -1710,11 +1608,9 @@
 
             function() {
 
-
                 openPhoneTab(
                     "about-tab"
                 );
-
 
             }
 
@@ -1723,7 +1619,7 @@
 
 
     /* ================================================= */
-    /* GAMES NAV BUTTON */
+    /* GAMES BUTTON */
     /* ================================================= */
 
     document
@@ -1736,11 +1632,9 @@
 
             function() {
 
-
                 openPhoneTab(
                     "games-tab"
                 );
-
 
             }
 
@@ -1749,10 +1643,18 @@
 
 
     /* ================================================= */
-    /* START WITH ALL TABS CLOSED */
+    /* PAGE LOAD */
     /* ================================================= */
 
-    closeAllTabs();
+    if (
+        document.body.classList.contains(
+            "pc-view"
+        )
+    ) {
+
+        openAllTabs();
+
+    }
 
 
 </script>
