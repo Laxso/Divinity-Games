@@ -6,10 +6,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Divinity Games</title>
     <link rel="stylesheet" href="app.css">
+
     <!-- Importing Google Fonts for headings -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap">
+
     <style>
+
         /* Additional inline CSS */
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -24,14 +28,25 @@
             padding: 15px 0;
         }
 
+        nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
         nav ul {
             list-style-type: none;
             padding: 0;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
         }
 
         nav ul li {
             display: inline;
-            margin: 0 15px;
+            margin: 0;
         }
 
         nav ul li a {
@@ -62,7 +77,8 @@
             cursor: pointer;
         }
 
-        .about-section, .artist-section {
+        .about-section,
+        .artist-section {
             padding: 50px;
             background-color: #f4f4f4;
         }
@@ -81,257 +97,796 @@
             margin-top: 50px;
         }
 
+
+        /* ================================================= */
+        /* PHONE VIEW */
+        /* ================================================= */
+
+        body.phone-view header nav {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 10px 15px;
+        }
+
+        /* Logo */
+
+        body.phone-view header nav > img {
+            max-width: 280px !important;
+            margin-bottom: 10px;
+            align-self: flex-start;
+        }
+
+        /* Put buttons vertically on left */
+
+        body.phone-view header nav ul {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            justify-content: flex-start !important;
+            gap: 5px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        body.phone-view header nav ul li {
+            display: block !important;
+            margin: 0 !important;
+        }
+
+        /* Smaller phone buttons */
+
+        body.phone-view header nav ul li button,
+        body.phone-view #toggleView {
+            font-size: 11px !important;
+            padding: 7px 12px !important;
+            border-radius: 15px !important;
+        }
+
+        /* Smaller page spacing */
+
+        body.phone-view main {
+            padding: 10px;
+        }
+
+        body.phone-view .hero {
+            padding: 35px 15px;
+        }
+
+        body.phone-view .about-section,
+        body.phone-view .artist-section {
+            padding: 20px;
+        }
+
+        body.phone-view .game-grid {
+            flex-direction: column;
+        }
+
     </style>
+
 </head>
+
+
 <body class="pc-view">
 
-<!-- Header Section -->
+
+<!-- ================================================= -->
+<!-- HEADER -->
+<!-- ================================================= -->
+
 <header>
+
     <nav>
-        <!-- Logo -->
-        <img src="1.png" alt="Divinity Games Logo" style="max-width:200px; height:auto;">
-
-        <!-- Nav Buttons -->
-        <ul style="list-style:none; display:flex; gap:10px; padding:0; margin:0;">
-    <li>
-        <a href="#home" style="text-decoration:none;">
-            <button class="bounce-item" style="
-                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-                color: white;
-                font-size: 14px;
-                font-weight: bold;
-                padding: 10px 18px;
-                border: none;
-                border-radius: 20px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            ">Home</button>
-        </a>
-    </li>
-    <li>
-        <a href="#about" style="text-decoration:none;">
-            <button class="bounce-item" style="
-                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-                color: white;
-                font-size: 14px;
-                font-weight: bold;
-                padding: 10px 18px;
-                border: none;
-                border-radius: 20px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            ">About</button>
-        </a>
-    </li>
-    <li>
-        <a href="#games" style="text-decoration:none;">
-            <button class="bounce-item" style="
-                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-                color: white;
-                font-size: 14px;
-                font-weight: bold;
-                padding: 10px 18px;
-                border: none;
-                border-radius: 20px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            ">Games</button>
-        </a>
-    </li>
-    <li>
-        <a href="https://laxso.github.io/Updates-page/" target="_blank" style="text-decoration:none;">
-            <button class="bounce-item" style="
-                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-                color: white;
-                font-size: 14px;
-                font-weight: bold;
-                padding: 10px 18px;
-                border: none;
-                border-radius: 20px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            ">Progress Updates</button>
-        </a>
-    </li>
-    <li>
-        <a href="https://laxso.github.io/Join-the-team/" target="_blank" style="text-decoration:none;">
-            <button class="bounce-item" style="
-                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-                color: white;
-                font-size: 14px;
-                font-weight: bold;
-                padding: 10px 18px;
-                border: none;
-                border-radius: 20px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            ">Join the Team</button>
-        </a>
-    </li>
-</ul>
 
 
-        <!-- Toggle View Button -->
-<button id="toggleView" class="bounce-item" onclick="toggleViewMode()" 
-    style="
-        background: linear-gradient(45deg,  #ff1971, #ad16a5, #51107c, #120447);
-        color: white;
-        font-size: 14px;
-        font-weight: bold;
-        padding: 12px 20px;
-        border: none;
-        border-radius: 25px;
-        cursor: pointer;
-        box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-    ">
-    Switch to Phone View
-</button>
+        <!-- LOGO -->
+
+        <img
+            src="1.png"
+            alt="Divinity Games Logo"
+            style="
+                max-width:400px;
+                width:100%;
+                height:auto;
+            "
+        >
+
+
+        <!-- NAV BUTTONS -->
+
+        <ul style="
+            list-style:none;
+            display:flex;
+            gap:10px;
+            padding:0;
+            margin:0;
+        ">
+
+
+            <!-- SWITCH VIEW -->
+
+            <li>
+
+                <button
+                    id="toggleView"
+                    class="bounce-item"
+                    onclick="toggleViewMode()"
+
+                    style="
+                        background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                        color: white;
+                        font-size: 14px;
+                        font-weight: bold;
+                        padding: 10px 18px;
+                        border: none;
+                        border-radius: 20px;
+                        cursor: pointer;
+                        box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                    "
+                >
+
+                    Switch to Phone View
+
+                </button>
+
+            </li>
+
+
+            <!-- HOME -->
+
+            <li>
+
+                <a
+                    href="#home"
+                    style="text-decoration:none;"
+                >
+
+                    <button
+                        class="bounce-item"
+
+                        style="
+                            background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                            color: white;
+                            font-size: 14px;
+                            font-weight: bold;
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 20px;
+                            cursor: pointer;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                        "
+                    >
+
+                        Home
+
+                    </button>
+
+                </a>
+
+            </li>
+
+
+            <!-- ABOUT -->
+
+            <li>
+
+                <a
+                    href="#about"
+                    style="text-decoration:none;"
+                >
+
+                    <button
+                        class="bounce-item"
+
+                        style="
+                            background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                            color: white;
+                            font-size: 14px;
+                            font-weight: bold;
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 20px;
+                            cursor: pointer;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                        "
+                    >
+
+                        About
+
+                    </button>
+
+                </a>
+
+            </li>
+
+
+            <!-- GAMES -->
+
+            <li>
+
+                <a
+                    href="#games"
+                    style="text-decoration:none;"
+                >
+
+                    <button
+                        class="bounce-item"
+
+                        style="
+                            background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                            color: white;
+                            font-size: 14px;
+                            font-weight: bold;
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 20px;
+                            cursor: pointer;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                        "
+                    >
+
+                        Games
+
+                    </button>
+
+                </a>
+
+            </li>
+
+
+            <!-- PROGRESS UPDATES -->
+
+            <li>
+
+                <a
+                    href="https://laxso.github.io/Updates-page/"
+                    target="_blank"
+                    style="text-decoration:none;"
+                >
+
+                    <button
+                        class="bounce-item"
+
+                        style="
+                            background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                            color: white;
+                            font-size: 14px;
+                            font-weight: bold;
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 20px;
+                            cursor: pointer;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                        "
+                    >
+
+                        Progress Updates
+
+                    </button>
+
+                </a>
+
+            </li>
+
+
+            <!-- JOIN THE TEAM -->
+
+            <li>
+
+                <a
+                    href="https://laxso.github.io/Join-the-team/"
+                    target="_blank"
+                    style="text-decoration:none;"
+                >
+
+                    <button
+                        class="bounce-item"
+
+                        style="
+                            background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                            color: white;
+                            font-size: 14px;
+                            font-weight: bold;
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 20px;
+                            cursor: pointer;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                        "
+                    >
+
+                        Join the Team
+
+                    </button>
+
+                </a>
+
+            </li>
+
+
+        </ul>
 
     </nav>
+
 </header>
 
 
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <h2>Welcome to Divinity Games</h2>
-            <p>Experience the future of gaming without microtransactions, battle passes, or pay-to-win strategies.</p>
-            <button 
-    class="bounce-item" 
-    style="
-        background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
-        color: white;
-        font-size: 16px;
-        font-weight: bold;
-        padding: 12px 25px;
-        border: none;
-        border-radius: 25px;
-        cursor: pointer;
-        box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-    " 
-    onclick="learnMore()">
-    Learn More
-</button>
-        </section>
 
-<!-- Social Media Section -->
-<section id="social-media" class="about-section" style="text-align:center;">
-    <h2>Follow Us</h2>
-    <div style="display: flex; justify-content: center; align-items: flex-start; gap: 60px; flex-wrap: wrap; margin-top: 20px;">
-        
-        <!-- Instagram -->
-        <div style="text-align: center; max-width: 280px;">
-            <a href="https://www.instagram.com/mr_blue_the_game_dev?igsh=MWlvbnVzZWFlMm1laQ%3D%3D&utm_source=qr" target="_blank" style="text-decoration:none;">
-                <button class="bounce-item insta-btn">Instagram</button>
-            </a>
-            <div style="margin-top: 12px;">
-                <img src="IMG_0521.jpg" alt="Instagram QR Code" class="bounce-item" style="max-width:200px; border-radius:12px;">
-                <p style="margin-top:8px; font-size:16px; font-weight:bold; color:#fff;">@mr_blue_the_game_dev</p>
+<!-- ================================================= -->
+<!-- MAIN CONTENT -->
+<!-- ================================================= -->
+
+<main>
+
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+        <h2>
+            Welcome to Divinity Games
+        </h2>
+
+        <p>
+            Experience the future of gaming without microtransactions, battle passes, or pay-to-win strategies.
+        </p>
+
+
+        <button
+            class="bounce-item"
+
+            style="
+                background: linear-gradient(45deg, #ff1971, #ad16a5, #51107c, #120447);
+                color: white;
+                font-size: 16px;
+                font-weight: bold;
+                padding: 12px 25px;
+                border: none;
+                border-radius: 25px;
+                cursor: pointer;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            "
+
+            onclick="learnMore()"
+        >
+
+            Learn More
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- SOCIAL MEDIA -->
+    <!-- ================================================= -->
+
+    <section
+        id="social-media"
+        class="about-section"
+        style="text-align:center;"
+    >
+
+        <h2>
+            Follow Us
+        </h2>
+
+
+        <div
+            style="
+                display:flex;
+                justify-content:center;
+                align-items:flex-start;
+                gap:60px;
+                flex-wrap:wrap;
+                margin-top:20px;
+            "
+        >
+
+
+            <!-- INSTAGRAM -->
+
+            <div
+                style="
+                    text-align:center;
+                    max-width:280px;
+                "
+            >
+
+                <a
+                    href="https://www.instagram.com/mr_blue_the_game_dev?igsh=MWlvbnVzZWFlMm1laQ%3D%3D&utm_source=qr"
+                    target="_blank"
+                    style="text-decoration:none;"
+                >
+
+                    <button class="bounce-item insta-btn">
+                        Instagram
+                    </button>
+
+                </a>
+
+
+                <div style="margin-top:12px;">
+
+                    <img
+                        src="IMG_0521.jpg"
+                        alt="Instagram QR Code"
+                        class="bounce-item"
+
+                        style="
+                            max-width:200px;
+                            border-radius:12px;
+                        "
+                    >
+
+                    <p
+                        style="
+                            margin-top:8px;
+                            font-size:16px;
+                            font-weight:bold;
+                            color:#fff;
+                        "
+                    >
+
+                        @mr_blue_the_game_dev
+
+                    </p>
+
+                </div>
+
             </div>
+
+
+
+            <!-- YOUTUBE -->
+
+            <div
+                style="
+                    text-align:center;
+                    max-width:280px;
+                "
+            >
+
+                <a
+                    href="https://www.youtube.com/@mrblue6014"
+                    target="_blank"
+                    style="text-decoration:none;"
+                >
+
+                    <button class="bounce-item youtube-btn">
+                        YouTube
+                    </button>
+
+                </a>
+
+
+                <div style="margin-top:12px;">
+
+                    <img
+                        src="IMG_0522.jpg"
+                        alt="YouTube QR Code"
+                        class="bounce-item"
+
+                        style="
+                            max-width:200px;
+                            border-radius:12px;
+                        "
+                    >
+
+                    <p
+                        style="
+                            margin-top:8px;
+                            font-size:16px;
+                            font-weight:bold;
+                            color:#fff;
+                        "
+                    >
+
+                        Mr Blue's YouTube Channel
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
         </div>
 
-        <!-- YouTube -->
-        <div style="text-align: center; max-width: 280px;">
-            <a href="https://www.youtube.com/@mrblue6014" target="_blank" style="text-decoration:none;">
-                <button class="bounce-item youtube-btn">YouTube</button>
-            </a>
-            <div style="margin-top: 12px;">
-                <img src="IMG_0522.jpg" alt="YouTube QR Code" class="bounce-item" style="max-width:200px; border-radius:12px;">
-                <p style="margin-top:8px; font-size:16px; font-weight:bold; color:#fff;">Mr Blue's YouTube Channel</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-/* Gradient Instagram button */
-.insta-btn {
-    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-}
-
-/* Red YouTube button */
-.youtube-btn {
-    background: linear-gradient(45deg, #ff1919, #ad1616, #7c1010, #470404);
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-}
-
-/* Bounce animation */
-.bounce-item:hover {
-    animation: bounce 0.6s ease infinite;
-}
-
-@keyframes bounce {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
-}
-</style>
-
-
-</section>
+    </section>
 
 
 
-        <!-- About Us Section -->
-        <section id="about" class="about-section">
-            <h2>What is Divinity Games?</h2>
-            <p>Divinity Games is a passion-driven indie game development studio aiming to create games that focus on player enjoyment and fun. Founded by gamers, for gamers.</p>
-        </section>
+    <!-- ================================================= -->
+    <!-- SOCIAL BUTTON STYLING -->
+    <!-- ================================================= -->
+
+    <style>
+
+        /* Instagram */
+
+        .insta-btn {
+
+            background:
+                linear-gradient(
+                    45deg,
+                    #f58529,
+                    #dd2a7b,
+                    #8134af,
+                    #515bd4
+                );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            padding: 12px 20px;
+
+            border: none;
+
+            border-radius: 25px;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 4px 6px rgba(0,0,0,0.3);
+        }
 
 
-            <!-- About Me Section -->
-<section id="about-me" class="about-section">
-    <h2>About Me</h2>
-    <p>Hey, I’m Mr. Blue, and here’s a little about me. I was born and raised in Texas, and growing up, I moved around a lot from school to school. But through all that change, video games and tabletop games have always been my constant source of fun and joy.</p>
-    <p>As a gamer, I’ve explored everything from Nintendo to Xbox, PlayStation to PC. I’ve got more games than I could count. I’ve spent years diving into countless worlds and stories, and video games have always been there for me, through both the highs and the lows. They’ve taught me problem-solving, strategy, and the simple reminder to kick back and breathe every once in a while. I wouldn’t trade those experiences for anything.</p>
-    <p>Now, I’d be lying if I said I didn’t have concerns about the future of gaming. A lot of AAA companies these days are all about profits rather than player enjoyment. Many of the folks running these companies are more businessmen than gamers, focusing on microtransactions, battle passes, and pre-order DLCs which, if you ask me, feels like selling an incomplete game.</p>
-    <p>I’m no business guru, just a simple gamer in my twenties, and I want to create games that bring back that joy and nostalgia I’ve experienced over the years so that someone else can experience those same feelings.</p>
-    <p>Whether it’s narrative-driven adventures, strategic card games, or MMORPGs that aren’t pay-to-win, I’m all about games that prioritize fun and player enjoyment. I may be starting small with a visual novel and maybe that isn’t everyone’s cup of tea, but you have to start small to go somewhere big.</p>
-    <p>One thing’s for sure, Divinity Games is founded <b><i>By Gamers, For Gamers</i></b>. That’s what we’re all about. Games have always been there for me, and I want to create something that’ll do the same for others. That’s what drives me.</p>
-</section>
+        /* YouTube */
+
+        .youtube-btn {
+
+            background:
+                linear-gradient(
+                    45deg,
+                    #ff1919,
+                    #ad1616,
+                    #7c1010,
+                    #470404
+                );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            padding: 12px 20px;
+
+            border: none;
+
+            border-radius: 25px;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 4px 6px rgba(0,0,0,0.3);
+        }
+
+
+        /* Bounce Animation */
+
+        .bounce-item:hover {
+
+            animation:
+                bounce 0.6s ease infinite;
+
+        }
+
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-8px);
+
+            }
+
+        }
+
+    </style>
 
 
 
-        <!-- Visual Novel About Section -->
-        <section id="games" class="about-section">
-            <h2>What's Our Current Project About?</h2>
-<p>It’s a visual novel where you play as a college student who’s hit rock bottom and is slowly rediscovering his purpose. This romance-comedy blends lighthearted chaos with deeper, emotional storytelling. Touching on mature themes like mental health, sexual themes, and personal loss. While there’s no 18+ patch or nudity planned, the story contains adult language and suggestive content, and is intended for a mature audience.</p>
-<p>You start off flying under the radar but soon get roped into a struggling board games club filled with a colorful cast of characters. There’s Emi, the seemingly perfect club president with hidden layers, Aiko, your sporty and teasing childhood friend, Yui, a teacher who’s secretly a gaming nerd, Mika, a rich idol with her own reasons for joining, and Ken, your laid-back, ever-supportive best friend.</p>
-<p>Expect quirky moments, fierce rivalries like the Wenga League, and all the ups and downs of college romance. With laughs, surprises, and the chance for something deeper, every choice pulls you further into a story packed with humor, drama, and dare I say the thrill of building relationships.</p>
+    <!-- ================================================= -->
+    <!-- ABOUT US -->
+    <!-- ================================================= -->
 
-        </section>
-    </main>
+    <section
+        id="about"
+        class="about-section"
+    >
 
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; 2024 Divinity Games.</p>
-    </footer>
+        <h2>
+            What is Divinity Games?
+        </h2>
 
-    <!-- JavaScript for Smooth Scrolling -->
-    <script>
-        function learnMore() {
-            document.querySelector('#about').scrollIntoView({
+        <p>
+            Divinity Games is a passion-driven indie game development studio aiming to create games that focus on player enjoyment and fun. Founded by gamers, for gamers.
+        </p>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- ABOUT ME -->
+    <!-- ================================================= -->
+
+    <section
+        id="about-me"
+        class="about-section"
+    >
+
+        <h2>
+            About Me
+        </h2>
+
+        <p>
+            Hey, I’m Mr. Blue, and here’s a little about me. I was born and raised in Texas, and growing up, I moved around a lot from school to school. But through all that change, video games and tabletop games have always been my constant source of fun and joy.
+        </p>
+
+        <p>
+            As a gamer, I’ve explored everything from Nintendo to Xbox, PlayStation to PC. I’ve got more games than I could count. I’ve spent years diving into countless worlds and stories, and video games have always been there for me, through both the highs and the lows. They’ve taught me problem-solving, strategy, and the simple reminder to kick back and breathe every once in a while. I wouldn’t trade those experiences for anything.
+        </p>
+
+        <p>
+            Now, I’d be lying if I said I didn’t have concerns about the future of gaming. A lot of AAA companies these days are all about profits rather than player enjoyment. Many of the folks running these companies are more businessmen than gamers, focusing on microtransactions, battle passes, and pre-order DLCs which, if you ask me, feels like selling an incomplete game.
+        </p>
+
+        <p>
+            I’m no business guru, just a simple gamer in my twenties, and I want to create games that bring back that joy and nostalgia I’ve experienced over the years so that someone else can experience those same feelings.
+        </p>
+
+        <p>
+            Whether it’s narrative-driven adventures, strategic card games, or MMORPGs that aren’t pay-to-win, I’m all about games that prioritize fun and player enjoyment. I may be starting small with a visual novel and maybe that isn’t everyone’s cup of tea, but you have to start small to go somewhere big.
+        </p>
+
+        <p>
+            One thing’s for sure, Divinity Games is founded
+            <b>
+                <i>
+                    By Gamers, For Gamers
+                </i>
+            </b>.
+            That’s what we’re all about. Games have always been there for me, and I want to create something that’ll do the same for others. That’s what drives me.
+        </p>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- CURRENT PROJECT -->
+    <!-- ================================================= -->
+
+    <section
+        id="games"
+        class="about-section"
+    >
+
+        <h2>
+            What's Our Current Project About?
+        </h2>
+
+        <p>
+            It’s a visual novel where you play as a college student who’s hit rock bottom and is slowly rediscovering his purpose. This romance-comedy blends lighthearted chaos with deeper, emotional storytelling. Touching on mature themes like mental health, sexual themes, and personal loss. While there’s no 18+ patch or nudity planned, the story contains adult language and suggestive content, and is intended for a mature audience.
+        </p>
+
+        <p>
+            You start off flying under the radar but soon get roped into a struggling board games club filled with a colorful cast of characters. There’s Emi, the seemingly perfect club president with hidden layers, Aiko, your sporty and teasing childhood friend, Yui, a teacher who’s secretly a gaming nerd, Mika, a rich idol with her own reasons for joining, and Ken, your laid-back, ever-supportive best friend.
+        </p>
+
+        <p>
+            Expect quirky moments, fierce rivalries like the Wenga League, and all the ups and downs of college romance. With laughs, surprises, and the chance for something deeper, every choice pulls you further into a story packed with humor, drama, and dare I say the thrill of building relationships.
+        </p>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- ================================================= -->
+<!-- FOOTER -->
+<!-- ================================================= -->
+
+<footer>
+
+    <p>
+        &copy; 2024 Divinity Games.
+    </p>
+
+</footer>
+
+
+
+<!-- ================================================= -->
+<!-- JAVASCRIPT -->
+<!-- ================================================= -->
+
+<script>
+
+    /* Learn More */
+
+    function learnMore() {
+
+        document
+            .querySelector('#about')
+            .scrollIntoView({
                 behavior: 'smooth'
             });
-        }
-    </script>
 
-    <script src="app.js"></script>
+    }
+
+
+
+    /* ================================================= */
+    /* PHONE / PC VIEW SWITCH */
+    /* ================================================= */
+
+    function toggleViewMode() {
+
+        const body =
+            document.body;
+
+        const button =
+            document.getElementById("toggleView");
+
+
+        if (
+            body.classList.contains("pc-view")
+        ) {
+
+            body.classList.remove(
+                "pc-view"
+            );
+
+            body.classList.add(
+                "phone-view"
+            );
+
+            button.textContent =
+                "Switch to PC View";
+
+        }
+
+        else {
+
+            body.classList.remove(
+                "phone-view"
+            );
+
+            body.classList.add(
+                "pc-view"
+            );
+
+            button.textContent =
+                "Switch to Phone View";
+
+        }
+
+    }
+
+</script>
+
+
+<script src="app.js"></script>
+
 
 </body>
 </html>
